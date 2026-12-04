@@ -129,7 +129,8 @@ p{margin:0 0 1em}
 .sc-date{font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-align:right}
 .sc-cols,.sc-row{display:grid;grid-template-columns:38px minmax(0,1fr) 48px 48px 48px;align-items:center}
 .sc-cols{font-size:.66rem;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:8px 0 6px}
-.sc-cols span:nth-child(n+3){text-align:center}
+.sc-cols span:nth-child(n+3){text-align:center;justify-self:center;white-space:nowrap}
+html[lang="de"] .sc-cols{letter-spacing:0}
 .sc-rows{list-style:none;margin:0;padding:0}
 .sc-rows li{border-top:1px solid var(--line)}
 .sc-row{min-height:50px}
@@ -214,7 +215,7 @@ p{margin:0 0 1em}
 .plan p{font-size:1rem;margin:0 0 16px}
 .plan .price{font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--ink);margin:auto 0 14px}
 .plan .price .cur{font-family:var(--sans);font-size:.46em;font-weight:500;vertical-align:.72em;margin:0 3px 0 0}
-html[lang="es"] .plan .price .cur{vertical-align:0;margin:0 0 0 6px}
+html[lang="es"] .plan .price .cur,html[lang="de"] .plan .price .cur{vertical-align:0;margin:0 0 0 6px}
 .plan.best{background:var(--night);border-color:var(--gold);color:var(--on-dark)}
 .plan.best h3,.plan.best .price{color:#F7F2EA}
 .plan.best .meta{color:var(--gold-soft)}
@@ -374,6 +375,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="de" aria-pressed="false">DE</button>
     </div>
   </div>
 </header>
@@ -393,9 +395,9 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
         <span class="proof-t"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><u data-t="h.proof">5.0 on Tripadvisor · 65 reviews</u></span>
       </a>
       <a class="btn" id="cta" data-wa href="https://wa.me/34672587073" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-t="cta">Book your private session</span></a>
-      <p class="micro" data-t="h.micro">Opens WhatsApp with your message ready. We reply within 30 minutes, 09:00 to 22:00.</p>
+      <p class="micro" data-t="h.micro">Opens WhatsApp with your message ready. Every day, 09:00 to 22:00.</p>
     </div>
-    <figure class="hero-img"><img src="assets/img/table.jpg" width="800" height="1000" data-alt="table" alt="A massage table made up with white linen beside a lava-stone wall" loading="lazy"></figure>
+    <figure class="hero-img"><img src="assets/img/table.jpg" width="800" height="1000" data-alt="table" alt="A massage table beside a lava-stone wall" loading="lazy"></figure>
   </div>
 </section>
 
@@ -404,7 +406,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
   <div class="wrap">
     <ul>
       <li><svg aria-hidden="true"><use href="#i-ok"/></svg><div><b data-t="p.1t">Built for golfers</b><span data-t="p.1d">We work where your swing puts the most strain.</span></div></li>
-      <li><svg aria-hidden="true"><use href="#i-ok"/></svg><div><b data-t="p.2t">In your villa</b><span data-t="p.2d">Table, linen and oils arrive with us.</span></div></li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg><div><b data-t="p.2t">In your villa</b><span data-t="p.2d">Massage table, towels, aromatic oils and music arrive with us.</span></div></li>
       <li><svg aria-hidden="true"><use href="#i-ok"/></svg><div><b data-t="p.3t">Two therapists</b><span data-t="p.3d">You and your partner at the same time.</span></div></li>
     </ul>
   </div>
@@ -444,7 +446,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       </div>
       <div class="sc-cols" aria-hidden="true"><span data-t="c.col1">Hole</span><span data-t="c.col2">Where</span><span data-t="c.col3">Fine</span><span data-t="c.col4">Tight</span><span data-t="c.col5">Sore</span></div>
       <ol class="sc-rows" id="rows"></ol>
-      <noscript><p style="padding:14px 0;margin:0">This card needs JavaScript. You can still book: message us on WhatsApp at +34 672 58 70 73.<br>Esta tarjeta necesita JavaScript. Puedes reservar igualmente: escríbenos por WhatsApp al +34 672 58 70 73.</p></noscript>
+      <noscript><p style="padding:14px 0;margin:0">This card needs JavaScript. You can still book: message us on WhatsApp at +34 672 58 70 73.<br>Esta tarjeta necesita JavaScript. Puedes reservar igualmente: escríbenos por WhatsApp al +34 672 58 70 73.<br>Diese Karte braucht JavaScript. Buchen können Sie trotzdem: Schreiben Sie uns per WhatsApp an +34 672 58 70 73.</p></noscript>
       <div class="sc-total"><span data-t="c.total">Total</span><b id="total">E</b></div>
       <div class="sc-read" id="read" aria-live="polite"></div>
       <div class="sc-sign" aria-hidden="true"><span><i data-t="c.sig1v">You</i><small data-t="c.sig1">Player</small></span><span><i>Esther &amp; Sara</i><small data-t="c.sig2">Marker</small></span></div>
@@ -471,7 +473,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       </div>
       <div class="fact">
         <p class="big" data-t="f.3b">Looser, less sore</p>
-        <p data-t="f.3t">After exercise, massage brings small but real gains in flexibility and less soreness the next day.</p>
+        <p data-t="f.3t">Massage brings small but real gains in flexibility, and less muscle soreness in the days after exercise.</p>
         <p class="src"><a href="https://doi.org/10.1136/bmjsem-2019-000614" target="_blank" rel="noopener" data-t="f.3s">BMJ Open Sport Exerc Med, 2020. 29 trials, 1,012 people.</a></p>
       </div>
     </div>
@@ -491,8 +493,8 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     <h2 data-t="w.title">From your message to the table</h2>
     <div class="how">
       <ol class="steps">
-        <li><div><b data-t="w.1t">You message us</b><span data-t="w.1d">Tell us the day and roughly what time. We reply within 30 minutes with two times to choose from.</span></div></li>
-        <li><div><b data-t="w.2t">We come to you</b><span data-t="w.2d">A professional table, fresh linen, oils and music. Terrace, living room or bedroom: you choose.</span></div></li>
+        <li><div><b data-t="w.1t">You message us</b><span data-t="w.1d">Tell us the day and roughly what time. We reply with two times to choose from.</span></div></li>
+        <li><div><b data-t="w.2t">We come to you</b><span data-t="w.2d">A massage table, towels, aromatic oils and music. Terrace, living room or bedroom: you choose.</span></div></li>
         <li><div><b data-t="w.3t">Two minutes of questions</b><span data-t="w.3d">Where you feel it, how often you play, anything we should leave alone.</span></div></li>
         <li><div><b data-t="w.4t">Ninety minutes of work</b><span data-t="w.4d">Back, hips, shoulders, forearms, legs. Firm where you need it, slow where it helps.</span></div></li>
         <li><div><b data-t="w.5t">You stay where you are</b><span data-t="w.5d">No car, no reception desk. The shower and the pool are a few steps away.</span></div></li>
@@ -524,7 +526,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       </figure>
       <figure class="rev">
         <span class="stars" aria-label="5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-        <blockquote data-t="r.q2">“I spent a week in Maspalomas to taking a break, but due to my back pain I decided to look for a massage therapist. […] Just as I had hoped, she was a true professional. Since I text her for the appointment, till the end. In short, money well spent!”</blockquote>
+        <blockquote data-t="r.q2">“Excellent experience with Revive Gran Canaria. I spent a week in Maspalomas to taking a break, but due to my back pain I decided to look for a massage therapist. […] Just as I had hoped, she was a true professional. Since I text her for the appointment, till the end. In short, money well spent! […]”</blockquote>
         <figcaption><span class="mono" aria-hidden="true">C</span><span><b>Cosimo Santese</b><span data-t="r.m2">Taranto, Italy · July 2026 · travelling solo</span></span></figcaption>
       </figure>
       <figure class="rev">
@@ -563,7 +565,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
         <img src="assets/img/esther.jpg" width="640" height="800" data-alt="esther" alt="Esther Peralta in the Re·Vive uniform" loading="lazy">
         <h3>Esther Peralta</h3>
         <p data-t="t.e">Massage therapist and fitness trainer. Speaks five languages, Dutch included.</p>
-        <blockquote data-t="t.eq">“I had a massage with Esther, she really cares about the overall wellbeing of her clients!” Patricia C, Tripadvisor</blockquote>
+        <blockquote data-t="t.eq">“I had a massage with Esther, she really cares about the overall wellbeing of her clients! […]” Patricia C, Tripadvisor</blockquote>
       </figure>
       <figure class="tm">
         <img src="assets/img/sara.jpg" width="640" height="800" data-alt="sara" alt="Sara Gomes in the Re·Vive uniform" loading="lazy">
@@ -575,15 +577,13 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
   </div>
 </section>
 
-<!-- 4.4 FIDUCIA: garanzia sul processo, spacchettata. Mai sul risultato fisico -->
+<!-- 4.4 FIDUCIA: ascolto e regolazione della pressione -->
 <section class="sec b-navy">
   <div class="wrap">
     <p class="eyebrow" data-t="g.eyebrow">Our side of the deal</p>
     <h2 data-t="g.title">If it isn’t right, you say so</h2>
     <ul class="deal">
       <li><b data-t="g.1t">Pressure too firm, or too light?</b><span data-t="g.1d">Say it once. We change it on the spot.</span></li>
-      <li><b data-t="g.2t">Not what you expected?</b><span data-t="g.2d">Tell us in the first 15 minutes. We stop, and you pay nothing.</span></li>
-      <li><b data-t="g.3t">Round running late?</b><span data-t="g.3d">Message us from the course. We move your time the same day if we can, at no charge.</span></li>
     </ul>
     <p class="deal-note" data-t="g.note">We can’t promise what your body will do. We can promise how we work.</p>
   </div>
@@ -597,10 +597,17 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     <div class="plans">
       <div class="plan" data-four>
         <h3 data-t="s.at">Four hands</h3>
-        <p class="meta" data-t="s.am">90 minutes · Esther and Sara together</p>
+        <p class="meta" data-t="s.am">60 minutes · Esther and Sara together</p>
         <p data-t="s.ad">Two therapists on one back, both sides at once. Our most thorough session after a week of golf.</p>
         <p class="price pr" data-t="s.ap"><span class="cur">€</span><span data-price="four"></span></p>
         <button type="button" class="btn ghost" data-pick="four" data-t="s.pick">Choose this one</button>
+      </div>
+      <div class="plan">
+        <h3 data-t="s.dt">The 120</h3>
+        <p class="meta" data-t="s.dm">120 minutes · one therapist</p>
+        <p data-t="s.dd">The whole body, with no rush: back, hips, shoulders, forearms and legs. For the day after a long round.</p>
+        <p class="price pr" data-t="s.dp"><span class="cur">€</span><span data-price="onetwenty"></span></p>
+        <button type="button" class="btn ghost" data-pick="onetwenty" data-t="s.pick">Choose this one</button>
       </div>
       <div class="plan best">
         <span class="badge" data-t="s.badge">Our recommendation</span>
@@ -619,10 +626,11 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       </div>
     </div>
     <div class="extras">
-      <p data-t="s.duo"><b>Playing as a pair?</b> One therapist each, side by side: 90 minutes<span class="pr">, €<span data-price="duo"></span> for both</span>.</p>
-      <p class="pr" data-t="s.inc"><b>One price.</b> It includes travel to Salobre, the table, linen and oils. Nothing is added on the day.</p>
-      <p class="npr" data-t="s.np"><b>The price.</b> You get it on WhatsApp, together with the times we have. Then you decide.</p>
-      <p data-t="s.few"><b>There are two of us.</b> One session, with the drive and the set-up, takes about two hours. That leaves only a few sessions a day, so book as early as you can.</p>
+      <p data-t="s.duo"><b>Playing as a pair?</b> One therapist each, side by side: 60 minutes<span class="pr">, €<span data-price="duo"></span> for both</span>.</p>
+      <p class="pr" data-t="s.inc"><b>Travel to your villa: +€20 per visit</b>, on top of the massage price. We bring the massage table, towels, aromatic oils and music. Cash only, when we finish.</p>
+      <p class="micro"><a id="villa-massages" href="../masajes-salobre/" data-t="s.other">Not here for golf? Massages for couples, families and children, at your villa.</a></p>
+      <p class="npr" data-t="s.np"><b>The times.</b> We send you our available times on WhatsApp. Then you decide.</p>
+      <p data-t="s.few"><b>There are two of us.</b> Every session also needs time for the drive and the set-up. That leaves only a few sessions a day, so book as early as you can.</p>
     </div>
   </div>
 </section>
@@ -638,10 +646,11 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
         <fieldset class="f">
           <legend data-t="b.l1">Session</legend>
           <div class="chips">
-            <label data-four><input type="radio" name="ses" value="four"><span data-t="b.s1">Four hands · 90 min</span></label>
+            <label data-four><input type="radio" name="ses" value="four"><span data-t="b.s1">Four hands · 60 min</span></label>
+            <label><input type="radio" name="ses" value="onetwenty"><span data-t="b.s5">The 120</span></label>
             <label><input type="radio" name="ses" value="ninety"><span data-t="b.s2">The Golfer’s 90</span></label>
             <label><input type="radio" name="ses" value="sixty"><span data-t="b.s3">The 60</span></label>
-            <label><input type="radio" name="ses" value="duo"><span data-t="b.s4">For two · 90 min</span></label>
+            <label><input type="radio" name="ses" value="duo"><span data-t="b.s4">For two · 60 min</span></label>
           </div>
         </fieldset>
         <fieldset class="f">
@@ -688,7 +697,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       <figure class="rev">
         <span class="stars" aria-label="5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
         <blockquote data-t="a.q2">“I had a lovely massage and can only recommend it. It was a very relaxing two hours that passed quickly. A friendly, competent masseuse who speaks English. I would gladly return!”</blockquote>
-        <figcaption><span class="mono" aria-hidden="true">R</span><span><b>Rene P</b><span data-t="a.m2">June 2026 · translated from German by Tripadvisor</span></span></figcaption>
+        <figcaption><span class="mono" aria-hidden="true">R</span><span><b>Rene P</b><span data-t="a.m2">June 2026 · travelling solo · translated from German by Tripadvisor</span></span></figcaption>
       </figure>
       <figure class="rev">
         <span class="stars" aria-label="5 out of 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
@@ -717,7 +726,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       <details><summary data-t="q.3q">Where do you set up, and what do I need?</summary><p data-t="q.3a">Terrace, living room or bedroom. We need a clear space of about 2 by 3 metres. Everything else comes with us.</p></details>
       <details><summary data-t="q.4q">Can my partner have one too?</summary><p data-t="q.4a">Yes. Esther and Sara can work side by side at the same time, or one after the other.</p></details>
       <details><summary data-t="q.5q">I have an injury. Is that a problem?</summary><p data-t="q.5a">Tell us when you book. A wellness massage does not replace a doctor or a physiotherapist. With a recent injury, sharp pain, numbness or tingling, see a doctor first.</p></details>
-      <details><summary data-t="q.6q">How do I pay?</summary><p data-t="q.6a">At the end of the session. We confirm the details when you book.</p></details>
+      <details><summary data-t="q.6q">How do I pay?</summary><p data-t="q.6a">Cash only, at the end of the session.</p></details>
       <details><summary data-t="q.7q">Is this part of the resort?</summary><p data-t="q.7a">No. Re·Vive is an independent wellness team. We come to private villas, hotels and homes across the south of Gran Canaria.</p></details>
     </div>
   </div>
@@ -763,7 +772,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     <h2 id="th-t" data-t="y.title">Thank you.</h2>
     <p data-t="y.lead">WhatsApp has opened with your message. Once you send it, this is what happens:</p>
     <ol>
-      <li data-t="y.1">We reply within 30 minutes, between 09:00 and 22:00, with two times.</li>
+      <li data-t="y.1">We reply with two times. Every day, 09:00 to 22:00.</li>
       <li data-t="y.2">You choose one and tell us where you are staying.</li>
       <li data-t="y.3">We arrive with everything. You only need a clear space of about 2 by 3 metres.</li>
     </ol>
@@ -785,12 +794,10 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
   /* ================= DA CAMBIARE QUI, E SOLO QUI =================
      Numero WhatsApp che riceve le richieste, prezzi, quattro mani sì o no. */
   var WA = "34672587073";            /* Sara, lo stesso numero del sito pubblico */
-  /* PREZZI. Finché Giuseppe non li conferma restano fuori dalla pagina: PRICES vale null, nessuna cifra
-     compare da nessuna parte e il prezzo si dice su WhatsApp. Al suo sì, al posto di null si scrive
-     { four: …, ninety: …, sixty: …, duo: … } con le cifre vere e, sulla STESSA riga, il commento
-     "confermati da Giuseppe il" seguito dalla data. Senza quel commento lo script che pubblica
-     (_tools/pubblica-pagine-revive.sh) si ferma: è la rete che impedisce a un prezzo di uscire per sbaglio. */
-  var PRICES = null;
+  /* PREZZI. Proposta di Sara per Salobre, in attesa di conferma.
+     Lo script di pubblicazione richiede la conferma sulla riga PRICES.
+     PRICES = null nasconde le cifre e rimanda la richiesta del prezzo a WhatsApp. */
+  var PRICES = { sixty: 70, ninety: 100, onetwenty: 120, four: 140, duo: 140 };   /* prezzi normali di Re·Vive, decisione di Sara nel PANEL del 2/12/2026 h 23:09 (Salobre lo gestiscono Sara ed Esther, decisione di Giuseppe del 30/11); trasferta 20 EUR A PARTE. confermati da Giuseppe il 4/12/2026 h 19:10 (chat con Claude: «Sì, pubblica ora»), dopo le risposte di Sara nel PANEL del 4/12 (coppia 60 minuti, viaggio a parte, minimo 45 minuti, solo contanti) */
   var FOUR_HANDS = true;             /* false = sparisce la scheda delle quattro mani */
   /* =============================================================== */
 
@@ -798,9 +805,12 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
   var qs = new URLSearchParams(location.search);
   /* Codice di provenienza neutro (?da=...): entra solo nel messaggio WhatsApp, nessun tracciamento */
   var ref = (qs.get("da") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 24);
+  /* Lingue: inglese, spagnolo, tedesco. Comanda ?lang=, poi la lingua del telefono; per tutte le altre, inglese */
+  var LANGS = { en: 1, es: 1, de: 1 };
   var lang = (qs.get("lang") || "").toLowerCase();
-  if (lang !== "es" && lang !== "en") {
-    lang = String(navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+  if (!LANGS[lang]) {
+    lang = String(navigator.language || "en").toLowerCase().slice(0, 2);
+    if (!LANGS[lang]) lang = "en";
   }
   /* Chi arriva da un cartello in villa legge "your villa"; dall'accademia o dall'hotel "where you are staying" */
   var inVilla = !ref || ref.charAt(0) === "v";
@@ -811,31 +821,49 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
   var ZONES = [
     { id: "neck",      en: "Neck",               es: "Cuello",
       enW: "It holds your head still while everything else turns. We release the muscles that tighten when you concentrate.",
-      esW: "Mantiene la cabeza quieta mientras todo lo demás gira. Soltamos los músculos que aprietas cuando te concentras." },
+      esW: "Mantiene la cabeza quieta mientras todo lo demás gira. Soltamos los músculos que aprietas cuando te concentras.",
+      de: "Nacken",
+      deW: "Er hält den Kopf ruhig, während sich alles andere dreht. Wir lockern die Muskeln, die sich anspannen, wenn Sie sich konzentrieren." },
     { id: "shoulders", en: "Shoulders",          es: "Hombros",
       enW: "They lift the club and bring it through, shot after shot. We work the back of the shoulder and under the shoulder blade.",
-      esW: "Suben el palo y lo acompañan, golpe tras golpe. Trabajamos la parte de atrás del hombro y debajo del omóplato." },
+      esW: "Suben el palo y lo acompañan, golpe tras golpe. Trabajamos la parte de atrás del hombro y debajo del omóplato.",
+      de: "Schultern",
+      deW: "Die Schultern heben den Schläger und führen ihn durch den Schwung, Schlag für Schlag. Wir arbeiten an der Rückseite der Schulter und unter dem Schulterblatt." },
     { id: "upper",     en: "Upper back",         es: "Espalda alta",
       enW: "This is where your turn comes from. We work around the ribs and along the long muscles beside the spine.",
-      esW: "De aquí sale tu giro. Trabajamos entre las costillas y los músculos largos que acompañan la columna." },
+      esW: "De aquí sale tu giro. Trabajamos entre las costillas y los músculos largos que acompañan la columna.",
+      de: "Oberer Rücken", deL: "oberer Rücken",
+      deW: "Von hier kommt Ihre Drehung. Wir arbeiten rund um die Rippen und entlang der langen Muskeln neben der Wirbelsäule." },
     { id: "lower",     en: "Lower back",         es: "Lumbares",
       enW: "It takes the load of every swing, and it is where golfers hurt most. We work either side of the spine, never on it.",
-      esW: "Aguantan la carga de cada swing y son la zona que más se queja en el golf. Trabajamos a los lados de la columna, nunca encima." },
+      esW: "Aguantan la carga de cada swing y son la zona que más se queja en el golf. Trabajamos a los lados de la columna, nunca encima.",
+      de: "Unterer Rücken", deL: "unterer Rücken",
+      deW: "Er trägt die Last jedes Schwungs, und hier tut es Golfern am häufigsten weh. Wir arbeiten links und rechts der Wirbelsäule, nie direkt darauf." },
     { id: "hips",      en: "Hips & glutes",      es: "Caderas y glúteos",
       enW: "Stiff hips and a tight lower back tend to go together. Slow, deep work on the glutes and the hip rotators.",
-      esW: "Cadera rígida y lumbares cargadas suelen ir juntas. Trabajo lento y profundo en glúteos y rotadores de la cadera." },
+      esW: "Cadera rígida y lumbares cargadas suelen ir juntas. Trabajo lento y profundo en glúteos y rotadores de la cadera.",
+      de: "Hüfte & Gesäß",
+      deW: "Eine steife Hüfte und ein verspannter unterer Rücken gehen oft Hand in Hand. Langsame, tiefe Arbeit an Gesäß und Hüftrotatoren." },
     { id: "thighs",    en: "Thighs & knees",     es: "Muslos y rodillas",
       enW: "Your legs hold the posture and start the downswing. We work the muscles above and behind the knee, not the joint.",
-      esW: "Las piernas sostienen la postura e inician la bajada. Trabajamos los músculos por encima y por detrás de la rodilla, no la articulación." },
+      esW: "Las piernas sostienen la postura e inician la bajada. Trabajamos los músculos por encima y por detrás de la rodilla, no la articulación.",
+      de: "Oberschenkel & Knie",
+      deW: "Die Beine stabilisieren Ihre Haltung und leiten den Abschwung ein. Wir arbeiten an den Muskeln über und hinter dem Knie, nicht am Gelenk." },
     { id: "calves",    en: "Calves & feet",      es: "Gemelos y pies",
-      enW: "Eighteen holes is a long walk. Calves and the soles of your feet get the attention they never get.",
-      esW: "Dieciocho hoyos son una buena caminata. Gemelos y plantas de los pies reciben la atención que nunca se les da." },
+      enW: "Buggy or not, this is a hilly course. Calves and the soles of your feet get the attention they never get.",
+      esW: "Con buggy o sin él, este es un campo con mucho desnivel. Gemelos y plantas de los pies reciben la atención que nunca se les da.",
+      de: "Waden & Füße",
+      deW: "Mit oder ohne Cart: Dieser Platz ist hügelig. Waden und Fußsohlen bekommen die Aufmerksamkeit, die sie sonst nie bekommen." },
     { id: "forearms",  en: "Forearms & elbows",  es: "Antebrazos y codos",
       enW: "Every shot starts with the grip. This is where golfers often feel it, so we go patiently along the forearm.",
-      esW: "Cada golpe empieza en el grip. Aquí es donde muchos golfistas lo notan, así que vamos con paciencia a lo largo del antebrazo." },
+      esW: "Cada golpe empieza en el grip. Aquí es donde muchos golfistas lo notan, así que vamos con paciencia a lo largo del antebrazo.",
+      de: "Unterarme & Ellbogen",
+      deW: "Jeder Schlag beginnt mit dem Griff. Hier spüren Golfer es oft, deshalb arbeiten wir uns geduldig am Unterarm entlang." },
     { id: "hands",     en: "Wrists & hands",     es: "Muñecas y manos",
       enW: "They take the shock of every shot off the turf. Small, precise work on palms, thumbs and wrists.",
-      esW: "Absorben el impacto de cada golpe contra el suelo. Trabajo fino en palmas, pulgares y muñecas." }
+      esW: "Absorben el impacto de cada golpe contra el suelo. Trabajo fino en palmas, pulgares y muñecas.",
+      de: "Handgelenke & Hände",
+      deW: "Handgelenke und Hände fangen bei jedem Schlag vom Boden den Stoß ab. Feine, genaue Arbeit an Handflächen, Daumen und Handgelenken." }
   ];
 
   /* Testi che il programma compone da solo */
@@ -852,12 +880,12 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       read0: ["Level par.", "Nothing is complaining. Sixty minutes is plenty."],
       read1: ["{n} over par.", "Almost a clean card. Sixty minutes, starting with: {areas}."],
       read2: ["{n} over par.", "Ninety minutes gives us time for these and the muscles around them: {areas}."],
-      read3: ["{n} over par.", "That is a lot to carry round a course. Four hands for ninety minutes. Esther and Sara work together, starting with: {areas}."],
+      read3: ["{n} over par.", "That is a lot to carry round a course. Four hands for sixty minutes. Esther and Sara work together, starting with: {areas}."],
       read3b: ["{n} over par.", "That is a lot to carry round a course. Ninety minutes now, and a second session before you fly home. We start with: {areas}."],
       rec: "Suggested",
       warn: "You marked something as sore. If the pain is sharp or new, or comes with numbness or tingling, see a doctor first. This is a wellness massage, not medical treatment.",
-      ses: { four: "Four hands, 90 minutes", ninety: "The Golfer's 90, 90 minutes", sixty: "The 60, 60 minutes", duo: "For two, 90 minutes each" },
-      sesShort: { four: "Four hands · 90 min", ninety: "The Golfer’s 90", sixty: "The 60", duo: "For two · 90 min" },
+      ses: { onetwenty: "The 120, 120 minutes", four: "Four hands, 60 minutes", ninety: "The Golfer's 90, 90 minutes", sixty: "The 60, 60 minutes", duo: "For two, 60 minutes each" },
+      sesShort: { onetwenty: "The 120", four: "Four hands · 60 min", ninety: "The Golfer’s 90", sixty: "The 60", duo: "For two · 60 min" },
       days: { today: "today", tomorrow: "tomorrow", other: "another day (I'll tell you which)" },
       ppl: { "1": "1", "2": "2", "3": "3 or more" },
       mHello: "Hello Re·Vive, I'm staying at Salobre and I'd like to book a golf massage.",
@@ -865,6 +893,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       mAskNP: "What times do you have, and what is the price?",
       money: function (n) { return "€" + n; },
       date: "en-GB",
+      ta: "https://www.tripadvisor.com/Attraction_Review-g230095-d25345235-Reviews-Revive_Massage_Health_Wellness-Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria.html",
       shared: "Link copied",
       shareText: "Golf massage that comes to the villa at Salobre. Have a look:",
       shareTextOther: "Golf massage that comes to where you’re staying at Salobre. Have a look:",
@@ -872,7 +901,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       langLabel: "Language", callLabel: "Call Re·Vive", closeLabel: "Close",
       stars: "5 out of 5", perks: "Why this massage",
       alts: {
-        table: "A massage table made up with white linen beside a lava-stone wall",
+        table: "A massage table beside a lava-stone wall",
         stones: "Warm basalt stones on a folded white towel",
         terrace: "A sun lounger on a terrace at sunset, with a foam roller beside it",
         esther: "Esther Peralta in the Re·Vive uniform",
@@ -891,19 +920,20 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       read0: ["Al par.", "Nada se queja. Con sesenta minutos basta."],
       read1: ["{n} sobre par.", "Una tarjeta casi limpia. Sesenta minutos, empezando por: {areas}."],
       read2: ["{n} sobre par.", "Noventa minutos nos dan tiempo para estas zonas y la musculatura de alrededor: {areas}."],
-      read3: ["{n} sobre par.", "Es mucha carga para pasearla por el campo. Cuatro manos durante noventa minutos. Esther y Sara trabajan juntas, empezando por: {areas}."],
+      read3: ["{n} sobre par.", "Es mucha carga para pasearla por el campo. Cuatro manos durante sesenta minutos. Esther y Sara trabajan juntas, empezando por: {areas}."],
       read3b: ["{n} sobre par.", "Es mucha carga para pasearla por el campo. Noventa minutos ahora y una segunda sesión antes de volver a casa. Empezamos por: {areas}."],
       rec: "Te proponemos",
       warn: "Has marcado una zona que te duele. Si el dolor es agudo o reciente, o viene con hormigueo o adormecimiento, consulta primero a un médico. Esto es un masaje de bienestar, no un tratamiento médico.",
-      ses: { four: "Cuatro manos, 90 minutos", ninety: "El 90 del golfista, 90 minutos", sixty: "El 60, 60 minutos", duo: "Para dos, 90 minutos cada uno" },
-      sesShort: { four: "Cuatro manos · 90 min", ninety: "El 90 del golfista", sixty: "El 60", duo: "Para dos · 90 min" },
+      ses: { onetwenty: "El 120, 120 minutos", four: "Cuatro manos, 60 minutos", ninety: "El 90 del golfista, 90 minutos", sixty: "El 60, 60 minutos", duo: "Para dos, 60 minutos cada uno" },
+      sesShort: { onetwenty: "El 120", four: "Cuatro manos · 60 min", ninety: "El 90 del golfista", sixty: "El 60", duo: "Para dos · 60 min" },
       days: { today: "hoy", tomorrow: "mañana", other: "otro día (os digo cuál)" },
       ppl: { "1": "1", "2": "2", "3": "3 o más" },
       mHello: "Hola Re·Vive, estoy en Salobre y quiero reservar un masaje para golfistas.",
       mSes: "Sesión", mDay: "Día", mPpl: "Personas", mCard: "Mi tarjeta", mAsk: "¿Qué horarios tenéis?",
       mAskNP: "¿Qué horarios tenéis y cuál es el precio?",
-      money: function (n) { return n + " €"; },
+      money: function (n) { return n + "\u00a0€"; },
       date: "es-ES",
+      ta: "https://www.tripadvisor.es/Attraction_Review-g230095-d25345235-Reviews-Revive_Massage_Health_Wellness-Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria.html",
       shared: "Enlace copiado",
       shareText: "Masaje para golfistas que viene a la villa en Salobre. Míralo:",
       shareTextOther: "Masaje para golfistas que viene a donde te alojas en Salobre. Míralo:",
@@ -911,25 +941,72 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
       langLabel: "Idioma", callLabel: "Llamar a Re·Vive", closeLabel: "Cerrar",
       stars: "5 de 5", perks: "Por qué este masaje",
       alts: {
-        table: "Una camilla de masaje vestida con sábanas blancas junto a un muro de piedra volcánica",
+        table: "Una camilla de masaje junto a un muro de piedra volcánica",
         stones: "Piedras de basalto calientes sobre una toalla blanca doblada",
         terrace: "Una tumbona en una terraza al atardecer, con un rodillo de espuma al lado",
         esther: "Esther Peralta con el uniforme de Re·Vive",
         sara: "Sara Gomes con el uniforme de Re·Vive"
+      }
+    },
+    de: {
+      title: "Golfmassage in Salobre · Re·Vive Gran Canaria",
+      desc: "Eine Massage für Golfer, direkt in Ihrer Villa in Salobre, mit Esther und Sara. 5,0 auf Tripadvisor. Buchung per WhatsApp.",
+      hTitleVilla: "Die Golfmassage, die in Ihre Villa kommt",
+      hTitleOther: "Die Golfmassage, die zu Ihnen kommt",
+      p2Other: "In Ihrer Unterkunft",
+      sev: ["gut", "steif", "schmerzhaft"],
+      par: "E",
+      start: ["Ihre Karte ist noch leer.", "Tippen Sie auf +1, wo es sich steif anfühlt, und auf +2, wo es schmerzt. Alles andere bleibt auf 0."],
+      read0: ["Even Par.", "Nichts meldet sich. Sechzig Minuten reichen völlig."],
+      read1: ["{n} über Par.", "Fast eine saubere Karte. Sechzig Minuten, und wir beginnen hier: {areas}."],
+      read2: ["{n} über Par.", "Neunzig Minuten geben uns Zeit für diese Zonen und die Muskeln rundherum: {areas}."],
+      read3: ["{n} über Par.", "Da tragen Sie einiges über den Platz. Vier Hände, sechzig Minuten. Esther und Sara arbeiten gemeinsam und beginnen hier: {areas}."],
+      read3b: ["{n} über Par.", "Da tragen Sie einiges über den Platz. Neunzig Minuten jetzt und eine zweite Massage vor dem Heimflug. Wir beginnen hier: {areas}."],
+      rec: "Unser Vorschlag",
+      warn: "Sie haben eine Zone als schmerzhaft markiert. Wenn der Schmerz stechend oder neu ist oder wenn Taubheitsgefühl oder Kribbeln dazukommt, gehen Sie bitte zuerst zum Arzt. Dies ist eine Wellnessmassage, keine medizinische Behandlung.",
+      ses: { onetwenty: "Die 120, 120 Minuten", four: "Vier Hände, 60 Minuten", ninety: "Die Golfer-90, 90 Minuten", sixty: "Die 60, 60 Minuten", duo: "Zu zweit, je 60 Minuten" },
+      sesShort: { onetwenty: "Die 120", four: "Vier Hände · 60 Min.", ninety: "Die Golfer-90", sixty: "Die 60", duo: "Zu zweit · 60 Min." },
+      days: { today: "heute", tomorrow: "morgen", other: "ein anderer Tag (ich schreibe Ihnen, welcher)" },
+      ppl: { "1": "1", "2": "2", "3": "3 oder mehr" },
+      mHello: "Hallo Re·Vive, ich wohne in Salobre und möchte eine Golfmassage buchen.",
+      mSes: "Massage", mDay: "Tag", mPpl: "Personen", mCard: "Meine Karte", mAsk: "Welche Termine haben Sie frei?",
+      mAskNP: "Welche Termine haben Sie frei, und was kostet es?",
+      money: function (n) { return n + "\u00a0€"; },
+      date: "de-DE",
+      ta: "https://www.tripadvisor.de/Attraction_Review-g230095-d25345235-Reviews-Revive_Massage_Health_Wellness-Maspalomas_San_Bartolome_de_Tirajana_Gran_Canaria.html",
+      shared: "Link kopiert",
+      shareText: "Golfmassage, die in Salobre direkt in die Villa kommt. Schau mal:",
+      shareTextOther: "Golfmassage, die in Salobre direkt in die Unterkunft kommt. Schau mal:",
+      aria: ["gut", "steif", "schmerzhaft"],
+      langLabel: "Sprache", callLabel: "Re·Vive anrufen", closeLabel: "Schließen",
+      stars: "5 von 5", perks: "Warum diese Massage",
+      alts: {
+        table: "Eine Massageliege vor einer Mauer aus Lavastein",
+        stones: "Warme Basaltsteine auf einem gefalteten weißen Handtuch",
+        terrace: "Eine Sonnenliege auf einer Terrasse bei Sonnenuntergang, daneben eine Faszienrolle",
+        esther: "Esther Peralta in Re·Vive-Berufskleidung",
+        sara: "Sara Gomes in Re·Vive-Berufskleidung"
       }
     }
   };
 
   /* Versione spagnola dei testi fissi: adattata, non tradotta. L'inglese è già nella pagina. */
   var ES = {
+    "s.dt": "El 120",
+    "s.dm": "120 minutos · una terapeuta",
+    "s.dd": "Todo el cuerpo, sin prisa: espalda, caderas, hombros, antebrazos y piernas. Para el día después de una vuelta larga.",
+    "b.s5": "El 120",
+    "s.other": "¿No vienes por el golf? Masajes para parejas, familias y niños, en tu villa.",
+    "s.dp": "<span data-price=\"onetwenty\"></span><span class=\"cur\"> €</span>",
+
     "cta": "Reserva tu sesión privada",
     "h.kicker": "Masaje a domicilio · Salobre Golf",
     "h.problem": "¿La espalda cargada después de 18 hoyos?",
     "h.promise": "Noventa minutos para los músculos que más trabajan en tu swing, en tu propia terraza. Esther o Sara llega con la camilla y tú no coges el coche.",
     "h.proof": "5,0 en Tripadvisor · 65 opiniones",
-    "h.micro": "Se abre WhatsApp con tu mensaje ya escrito. Respondemos en menos de 30 min, de 9:00 a 22:00.",
+    "h.micro": "Se abre WhatsApp con tu mensaje ya escrito. Todos los días, de 9:00 a 22:00.",
     "p.1t": "Pensado para golfistas", "p.1d": "Trabajamos donde más te carga el swing.",
-    "p.2t": "En tu villa", "p.2d": "La camilla, las sábanas y los aceites vienen con nosotras.",
+    "p.2t": "En tu villa", "p.2d": "La camilla, las toallas, los aceites aromáticos y la música vienen con nosotras.",
     "p.3t": "Dos terapeutas", "p.3d": "Tu pareja y tú a la vez.",
     "c.eyebrow": "Rellena tu tarjeta",
     "c.title": "Nueve hoyos. Nueve zonas de tu cuerpo.",
@@ -941,17 +1018,17 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "c.col1": "Hoyo", "c.col2": "Zona", "c.col3": "Bien", "c.col4": "Carga", "c.col5": "Dolor",
     "c.total": "Total",
     "c.sig1": "Jugador", "c.sig1v": "Tú", "c.sig2": "Marcador",
-    "c.send": "Enviar mi tarjeta por WhatsApp",
+    "c.send": "Enviar mi tarjeta",
     "f.eyebrow": "Lo que dicen los estudios",
     "f.title": "Por qué el golf carga el cuerpo, y lo que un masaje puede hacer de verdad",
-    "f.1b": "56,6 %",
+    "f.1b": "56,6\u00a0%",
     "f.1t": "de los golfistas aficionados ha tenido alguna lesión de músculos, articulaciones o tendones a lo largo de su vida.",
     "f.1s": "Br J Sports Med, 2024. Revisión de 20 estudios, 9.221 golfistas.",
     "f.2b": "Lumbares",
     "f.2t": "La zona que más se lesiona, por delante del codo. Sobre todo por repetir el mismo gesto, más que por un mal swing.",
     "f.2s": "Phys Sportsmed, 2024. Encuesta a 303 golfistas del Reino Unido.",
     "f.3b": "Más suelto, menos agujetas",
-    "f.3t": "Después del ejercicio, el masaje aporta mejoras pequeñas pero reales en flexibilidad, y menos agujetas al día siguiente.",
+    "f.3t": "El masaje aporta mejoras pequeñas pero reales en flexibilidad, y menos agujetas en los días siguientes al ejercicio.",
     "f.3s": "BMJ Open Sport Exerc Med, 2020. 29 ensayos, 1.012 personas.",
     "f.ht": "Lo que no va a hacer",
     "f.hd": "Darte metros. En esos mismos ensayos el masaje no mejoró la fuerza, el sprint, el salto ni la resistencia.",
@@ -959,12 +1036,12 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "f.aim": "Lo que buscamos es más sencillo: una espalda que gire mejor mañana y unas piernas que no sigan pagando la vuelta de hoy.",
     "w.eyebrow": "Cómo funciona",
     "w.title": "De tu mensaje a la camilla",
-    "w.1t": "Nos escribes", "w.1d": "Dinos el día y más o menos la hora. Te respondemos en menos de 30 minutos con dos horarios para elegir.",
-    "w.2t": "Vamos a donde estás", "w.2d": "Camilla profesional, sábanas limpias, aceites y música. Terraza, salón o dormitorio: eliges tú.",
+    "w.1t": "Nos escribes", "w.1d": "Dinos el día y más o menos la hora. Te respondemos con dos horarios para elegir.",
+    "w.2t": "Vamos a donde estás", "w.2d": "Camilla, toallas, aceites aromáticos y música. Terraza, salón o dormitorio: eliges tú.",
     "w.3t": "Dos minutos de preguntas", "w.3d": "Dónde lo notas, cuánto juegas, qué zona prefieres que no toquemos.",
     "w.4t": "Noventa minutos de trabajo", "w.4d": "Espalda, caderas, hombros, antebrazos y piernas. Firme donde hace falta, lento donde ayuda.",
     "w.5t": "Tú te quedas donde estás", "w.5d": "Sin coche y sin recepción. La ducha y la piscina, a dos pasos.",
-    "w.anchor": "A tarifa normal, una vuelta aquí en temporada alta cuesta más de 100 €. Has pagado los vuelos, la villa y los green fees. Esto es para lo único que no se alquila: el cuerpo que juega.",
+    "w.anchor": "A tarifa normal, una vuelta aquí en temporada alta cuesta más de 100\u00a0€. Has pagado los vuelos, la villa y los green fees. Esto es para lo único que no se alquila: el cuerpo que juega.",
     "r.eyebrow": "Lo que dicen los clientes",
     "r.title": "5,0 en Tripadvisor, con 65 opiniones",
     "r.lead": "Número 8 de 79 spas y centros de bienestar en Maspalomas, comprobado el 1 de octubre de 2026.",
@@ -972,7 +1049,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "r.lead3": "Hablan de lo que vas a recibir: cómo trabajamos y cómo tratamos a la gente. Aquí están tal como aparecen en Tripadvisor.",
     "r.q1": "“¡Reserva rápida y sencilla! ¡La masajista, muy profesional, incluso vino al hotel y se tomó mucho tiempo, incluyendo música y diferentes aceites de masaje! ¡Absolutamente recomendable! ¡Este masaje vale cada céntimo!”",
     "r.m1": "Herne, Alemania · julio de 2026 · traducida del alemán por Tripadvisor",
-    "r.q2": "“Pasé una semana en Maspalomas para tomarme un descanso, pero debido a mi dolor de espalda decidí buscar un masajista. […] Tal y como esperaba, fue una auténtica profesional. Desde que le envié el mensaje para la cita, hasta el final. En resumen, ¡dinero bien gastado!”",
+    "r.q2": "“Excelente experiencia con Revive Gran Canaria. Pasé una semana en Maspalomas para tomarme un descanso, pero debido a mi dolor de espalda decidí buscar un masajista. […] Tal y como esperaba, fue una auténtica profesional. Desde que le envié el mensaje para la cita, hasta el final. En resumen, ¡dinero bien gastado! […]”",
     "r.m2": "Tarento, Italia · julio de 2026 · viaje en solitario · traducida del inglés por Tripadvisor",
     "r.q3": "“Ayer disfruté de un masaje maravilloso con Esther en mi hotel de Playa del Inglés. Es muy amable y muy profesional. La tensión en el cuello y los hombros se alivió considerablemente. Después me sentí muy relajado. Recomiendo encarecidamente a Esther.”",
     "r.m3": "Marzo de 2026 · viaje en solitario · traducida del alemán por Tripadvisor",
@@ -988,18 +1065,16 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "t.title": "Esther y Sara",
     "t.lead": "Dos terapeutas. Llegan de uniforme, con todo lo necesario.",
     "t.e": "Masajista y entrenadora. Habla cinco idiomas, entre ellos el neerlandés.",
-    "t.eq": "“Tuve un masaje con Esther, ella realmente se preocupa por el bienestar general de sus clientes!” Patricia C, Tripadvisor (traducida del inglés)",
+    "t.eq": "“Tuve un masaje con Esther, ella realmente se preocupa por el bienestar general de sus clientes! […]” Patricia C, Tripadvisor (traducida del inglés)",
     "t.s": "Masajes y tratamientos corporales. Los clientes la nombran en sus opiniones.",
     "t.sq": "“¡Este fue uno de los mejores masajes de mi vida! Gracias, Sara […]” Timoteo69, Tripadvisor (traducida del inglés)",
     "g.eyebrow": "Nuestra parte del trato",
     "g.title": "Si algo no va bien, lo dices",
     "g.1t": "¿Demasiada presión, o demasiado poca?", "g.1d": "Dilo una vez. Lo cambiamos en el momento.",
-    "g.2t": "¿No es lo que esperabas?", "g.2d": "Dínoslo en los primeros 15 minutos. Paramos y no pagas nada.",
-    "g.3t": "¿Se te alarga la vuelta?", "g.3d": "Escríbenos desde el campo. Te cambiamos la hora ese mismo día si podemos, sin coste.",
     "g.note": "No podemos prometer lo que hará tu cuerpo. Sí cómo trabajamos nosotras.",
     "s.eyebrow": "Sesiones<span class=\"pr\"> y precios</span>",
     "s.title": "Elige tu vuelta",
-    "s.at": "Cuatro manos", "s.am": "90 minutos · Esther y Sara juntas",
+    "s.at": "Cuatro manos", "s.am": "60 minutos · Esther y Sara juntas",
     "s.ad": "Dos terapeutas sobre una misma espalda, los dos lados a la vez. Nuestra sesión más completa después de una semana de golf.",
     "s.ap": "<span data-price=\"four\"></span><span class=\"cur\">€</span>",
     "s.badge": "Nuestra recomendación",
@@ -1010,15 +1085,15 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "s.cd": "Dos o tres zonas, bien hechas. Ideal entre dos vueltas.",
     "s.cp": "<span data-price=\"sixty\"></span><span class=\"cur\">€</span>",
     "s.pick": "Elegir esta",
-    "s.duo": "<b>¿Jugáis en pareja?</b> Una terapeuta para cada uno, a la vez: 90 minutos<span class=\"pr\">, <span data-price=\"duo\"></span> € los dos</span>.",
-    "s.np": "<b>El precio.</b> Te lo decimos por WhatsApp, junto con los horarios que tenemos. Luego decides tú.",
-    "s.inc": "<b>Un solo precio.</b> Incluye el desplazamiento a Salobre, la camilla, las sábanas y los aceites. No se añade nada el día de la sesión.",
-    "s.few": "<b>Somos dos.</b> Una sesión, con el trayecto y el montaje, ocupa unas dos horas. Quedan pocas sesiones al día, así que reserva cuanto antes.",
+    "s.duo": "<b>¿Jugáis en pareja?</b> Una terapeuta para cada uno, a la vez: 60 minutos<span class=\"pr\">, <span data-price=\"duo\"></span> € los dos</span>.",
+    "s.np": "<b>Los horarios.</b> Te mandamos por WhatsApp los horarios libres. Luego decides tú.",
+    "s.inc": "<b>Desplazamiento a tu villa: +20\u00a0€ por visita</b>, aparte del precio del masaje. Llevamos la camilla, las toallas, los aceites aromáticos y la música. Solo efectivo, al terminar.",
+    "s.few": "<b>Somos dos.</b> Cada sesión necesita también el tiempo del trayecto y del montaje. Quedan pocas sesiones al día, así que reserva cuanto antes.",
     "b.eyebrow": "Reserva",
     "b.title": "Reserva tu sesión privada",
     "b.lead": "Tres toques y se abre WhatsApp con tu mensaje escrito. Puedes cambiar lo que quieras antes de enviarlo.",
     "b.l1": "Sesión", "b.l2": "Día", "b.l3": "¿Cuántos sois?",
-    "b.s1": "Cuatro manos · 90 min", "b.s2": "El 90 del golfista", "b.s3": "El 60", "b.s4": "Para dos · 90 min",
+    "b.s1": "Cuatro manos · 60 min", "b.s2": "El 90 del golfista", "b.s3": "El 60", "b.s4": "Para dos · 60 min",
     "b.d1": "Hoy", "b.d2": "Mañana", "b.d3": "Otro día",
     "b.p3": "3 o más",
     "b.msg": "Tu mensaje",
@@ -1030,7 +1105,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "a.q1": "“Sarah me hizo un masaje increíble durante mis vacaciones en la habitación de mi hotel, nada fue demasiada molestia, lo explicó todo, ¡la recomiendo encarecidamente!”",
     "a.m1": "Agosto de 2026 · viaje en solitario · traducida del inglés por Tripadvisor",
     "a.q2": "“Tuve un masaje agradable y solo puedo recomendarlo. Fueron dos horas muy relajantes, que pasaron rápidamente. Una masajista simpática y competente, que habla inglés. ¡Con gusto volvería!”",
-    "a.m2": "Junio de 2026 · traducida del alemán por Tripadvisor",
+    "a.m2": "Junio de 2026 · viaje en solitario · traducida del alemán por Tripadvisor",
     "a.q3": "“Excelente servicio a domicilio. Cumplieron con creces nuestras expectativas , consiguiendo que desconectáramos y liberaramos toda la tensión acumulada. Fueron muy amables y un trato profesional impecable.”",
     "a.m3": "Junio de 2026 · en pareja",
     "a.wt": "Quién está detrás de Re·Vive",
@@ -1052,7 +1127,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "q.5q": "Tengo una lesión. ¿Es un problema?",
     "q.5a": "Dínoslo al reservar. Un masaje de bienestar no sustituye a un médico ni a un fisioterapeuta. Con una lesión reciente, dolor agudo, hormigueo o adormecimiento, consulta primero a un médico.",
     "q.6q": "¿Cómo se paga?",
-    "q.6a": "Al terminar la sesión. Te confirmamos los detalles al reservar.",
+    "q.6a": "Solo en efectivo, al terminar la sesión.",
     "q.7q": "¿Esto forma parte del resort?",
     "q.7a": "No. Re·Vive es un equipo de bienestar independiente. Vamos a villas privadas, hoteles y casas en todo el sur de Gran Canaria.",
     "z.tag": "We bring wellness to your place.",
@@ -1064,12 +1139,170 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     "x.toast": "Jens M · Tripadvisor · julio de 2026 · traducida del alemán",
     "y.title": "Gracias.",
     "y.lead": "Se ha abierto WhatsApp con tu mensaje. Cuando lo envíes, pasa esto:",
-    "y.1": "Te respondemos en menos de 30 minutos, entre las 9:00 y las 22:00, con dos horarios.",
+    "y.1": "Te respondemos con dos horarios. Todos los días, de 9:00 a 22:00.",
     "y.2": "Eliges uno y nos dices dónde te alojas.",
     "y.3": "Llegamos con todo. Solo necesitas un espacio libre de unos 2 por 3 metros.",
     "y.next": "¿Juegas con amigos esta semana? Envíales esta página.",
     "y.close": "Volver a la página",
     "y.again": "¿No se ha abierto WhatsApp? Toca aquí."
+  };
+
+  /* Versione tedesca dei testi fissi: scritta per chi legge in tedesco, col "Sie". Le recensioni sono quelle di
+     tripadvisor.de, parola per parola: quattro sono originali tedeschi, le altre le ha tradotte Tripadvisor. */
+  var DE = {
+    "s.dt": "Die 120",
+    "s.dm": "120 Minuten · eine Therapeutin",
+    "s.dd": "Der ganze Körper, ohne Eile: Rücken, Hüften, Schultern, Unterarme und Beine. Für den Tag nach einer langen Runde.",
+    "b.s5": "Die 120",
+    "s.other": "Nicht wegen Golf hier? Massagen für Paare, Familien und Kinder, in Ihrer Villa.",
+    "s.dp": "<span data-price=\"onetwenty\"></span><span class=\"cur\"> €</span>",
+
+    "cta": "Ihre Massage buchen",
+    "h.kicker": "Mobile Massage · Salobre Golf",
+    "h.problem": "Verspannt nach 18 Löchern?",
+    "h.promise": "Neunzig Minuten für die Muskeln, die Ihr Schwung am stärksten fordert, direkt auf Ihrer Terrasse. Esther oder Sara kommt mit der Massageliege, und Ihr Auto bleibt stehen.",
+    "h.proof": "5,0 auf Tripadvisor · 65 Bewertungen",
+    "h.micro": "WhatsApp öffnet sich mit Ihrer fertigen Nachricht. Jeden Tag, 9:00 bis 22:00 Uhr.",
+    "p.1t": "Für Golfer gemacht", "p.1d": "Wir arbeiten dort, wo der Schwung den Körper am stärksten belastet.",
+    "p.2t": "In Ihrer Villa", "p.2d": "Massageliege, Handtücher, Aromaöle und Musik bringen wir mit.",
+    "p.3t": "Zwei Masseurinnen", "p.3d": "Sie und Ihre Begleitung zur gleichen Zeit.",
+    "c.eyebrow": "Füllen Sie Ihre Karte aus",
+    "c.title": "Neun Löcher. Neun Zonen Ihres Körpers.",
+    "c.lead": "Markieren Sie, wie sich jede Zone nach der Runde anfühlt. Ihre Karte zeigt uns, wo wir anfangen, und Ihnen, welche Massage passt.",
+    "c.legend": "Gut ist Par. Steif ist ein Bogey. Schmerz ist ein Doppelbogey.",
+    "c.figure": "Eine Figur in Bauchlage auf einer Massageliege, mit den neun nummerierten Zonen",
+    "c.privacy": "Nichts von dem, was Sie antippen, wird gespeichert oder an uns gesendet. Es steht nur in Ihrer eigenen WhatsApp-Nachricht, falls Sie sie abschicken.",
+    "c.cardname": "Körper-Scorekarte",
+    "c.col1": "Loch", "c.col2": "Zone", "c.col3": "Gut", "c.col4": "Steif", "c.col5": "Schmerz",
+    "c.total": "Gesamt",
+    "c.sig1": "Spieler", "c.sig1v": "Sie", "c.sig2": "Zähler",
+    "c.send": "Meine Karte senden",
+    "f.eyebrow": "Was die Forschung sagt",
+    "f.title": "Warum sich Golfer verspannen und was Massage wirklich kann",
+    "f.1b": "56,6\u00a0%",
+    "f.1t": "der Amateurgolfer hatten im Laufe ihres Lebens schon einmal eine Verletzung an Muskeln, Gelenken oder Sehnen.",
+    "f.1s": "Br J Sports Med, 2024. Übersichtsarbeit: 20 Studien, 9.221 Golfer.",
+    "f.2b": "Unterer Rücken",
+    "f.2t": "Am häufigsten betroffen, noch vor dem Ellbogen. Öfter durch die ständige Wiederholung derselben Bewegung als durch einen einzelnen schlechten Schwung.",
+    "f.2s": "Phys Sportsmed, 2024. Befragung von 303 Golfern in Großbritannien.",
+    "f.3b": "Beweglicher, weniger Muskelkater",
+    "f.3t": "Massage bringt kleine, aber echte Verbesserungen der Beweglichkeit und weniger Muskelkater in den Tagen nach der Belastung.",
+    "f.3s": "BMJ Open Sport Exerc Med, 2020. 29 Studien, 1.012 Personen.",
+    "f.ht": "Was Massage nicht kann",
+    "f.hd": "Ihnen mehr Länge bringen. In denselben Studien verbesserte Massage weder Kraft noch Sprint, Sprungkraft oder Ausdauer.",
+    "f.hd2": "Wer Ihnen mehr Länge von der Massageliege verspricht, bei dem lassen Sie das Portemonnaie besser stecken.",
+    "f.aim": "Worauf wir hinarbeiten, ist einfacher: ein Rücken, der sich morgen leichter dreht, und Beine, die nicht mehr für die heutige Runde büßen.",
+    "w.eyebrow": "So läuft es ab",
+    "w.title": "Von Ihrer Nachricht bis auf die Liege",
+    "w.1t": "Sie schreiben uns", "w.1d": "Nennen Sie uns den Tag und die ungefähre Uhrzeit. Wir antworten mit zwei Terminen zur Auswahl.",
+    "w.2t": "Wir kommen zu Ihnen", "w.2d": "Massageliege, Handtücher, Aromaöle und Musik. Terrasse, Wohnzimmer oder Schlafzimmer: Sie entscheiden.",
+    "w.3t": "Zwei Minuten Fragen", "w.3d": "Wo Sie es spüren, wie oft Sie spielen und was wir besser aussparen.",
+    "w.4t": "Neunzig Minuten Arbeit", "w.4d": "Rücken, Hüfte, Schultern, Unterarme, Beine. Kräftig, wo es nötig ist, und langsam, wo es guttut.",
+    "w.5t": "Sie bleiben, wo Sie sind", "w.5d": "Kein Auto, keine Rezeption. Dusche und Pool sind nur ein paar Schritte entfernt.",
+    "w.anchor": "Zum regulären Tarif kostet eine Runde hier in der Hochsaison mehr als 100\u00a0€. Flüge, Villa und Greenfees haben Sie bezahlt. Das hier ist für das Einzige, was man nicht mieten kann: den Körper, mit dem Sie spielen.",
+    "r.eyebrow": "Was Gäste sagen",
+    "r.title": "5,0 auf Tripadvisor, aus 65 Bewertungen",
+    "r.lead": "Nr.\u00a08 von 79 Spas und Wellnessangeboten in Maspalomas, Stand: 1.\u00a0Oktober 2026.",
+    "r.lead2": "In den Villen von Salobre arbeiten wir bereits. Die Golfmassage ist neu, deshalb schreibt keiner dieser Gäste über Golf.",
+    "r.lead3": "Dafür schreiben sie über das, was Sie erwartet: wie wir arbeiten und wie wir mit Menschen umgehen. Wir zeigen die Bewertungen genau so, wie sie auf Tripadvisor stehen.",
+    "r.q1": "„Schnelle, unkomplizierte Buchung! Die sehr professionelle Masseurin kam sogar ins Hotel und hat sich dafür eine Menge Zeit inkl. Musik und verschiedener Massageöle genommen! Absolut zu empfehlen! Diese Massage ist jeden Cent wert!“",
+    "r.m1": "Herne, Deutschland · Juli 2026",
+    "r.q2": "„Hervorragende Erfahrung mit Revive Gran Canaria. Ich habe eine Woche in Maspalomas verbracht, um eine Pause einzulegen, aber aufgrund meiner Rückenschmerzen entschied ich mich, nach einem Massagetherapeuten zu suchen. […] Genau wie ich gehofft hatte, war sie eine echte Fachkraft. Vom Zeitpunkt, als ich ihr wegen des Termins schrieb, bis zum Ende. Kurz gesagt, das Geld war gut angelegt! […]“",
+    "r.m2": "Taranto, Italien · Juli 2026 · allein gereist · von Tripadvisor aus dem Englischen übersetzt",
+    "r.q3": "„Ich hatte gestern in meinem Hotel in Playa del Ingles eine wohltuende Massage mit Esther. Sie ist sehr freundlich und sehr professionell. Meine Verspannungen im Nacken- und Schulterbereich wurden deutlich gelöst. Ich fühlte mich danach richtig entspannt. Ich kann Esther wärmstens empfehlen.“",
+    "r.m3": "März 2026 · allein gereist",
+    "r.q4": "„Sehr nett,sehr gute Massage ,bin sogar beinah eingeschlafen.“",
+    "r.n4": "Tripadvisor-Mitglied",
+    "r.m4": "Michelstadt, Deutschland · September 2026",
+    "r.q5": "„Ich hatte eine wirklich tolle Massage! Sie kamen sogar bis zu meinem Hotel in Maspalomas, was so praktisch war. Der Service war ausgezeichnet und ich habe mich die ganze Zeit über wohl und sicher gefühlt. […]“",
+    "r.m5": "Juli 2026 · allein gereist · von Tripadvisor aus dem Englischen übersetzt",
+    "r.q6": "„Ich habe mich in die Hände von Esther begeben und es war eine außergewöhnliche Erfahrung. Ich hoffe, es wiederholen zu können, wenn ich zurück auf die Insel komme. Sehr empfehlenswert.“",
+    "r.m6": "Mai 2026 · als Paar · von Tripadvisor aus dem Spanischen übersetzt",
+    "r.more": "Alle 65 Bewertungen auf Tripadvisor lesen",
+    "t.eyebrow": "Die Hände",
+    "t.title": "Esther und Sara",
+    "t.lead": "Zwei Masseurinnen. Beide kommen in Berufskleidung und bringen alles mit, was sie brauchen.",
+    "t.e": "Masseurin und Fitnesstrainerin. Spricht fünf Sprachen.",
+    "t.eq": "„Ich hatte eine Massage mit Esther, sie kümmert sich wirklich um das allgemeine Wohlbefinden ihrer Kunden! […]“ Patricia C, Tripadvisor (aus dem Englischen übersetzt)",
+    "t.s": "Massagen und Körperanwendungen. Gäste erwähnen sie in ihren Bewertungen namentlich.",
+    "t.sq": "„Das war eine der besten Massagen meines Lebens! Danke, Sara […]“ Timoteo69, Tripadvisor (aus dem Englischen übersetzt)",
+    "g.eyebrow": "Unser Teil der Abmachung",
+    "g.title": "Wenn etwas nicht passt, sagen Sie es",
+    "g.1t": "Zu viel Druck oder zu wenig?", "g.1d": "Ein Wort genügt. Wir passen den Druck sofort an.",
+    "g.note": "Was Ihr Körper tut, können wir nicht versprechen. Wie wir arbeiten, schon.",
+    "s.eyebrow": "Massagen<span class=\"pr\"> und Preise</span>",
+    "s.title": "Wählen Sie Ihre Runde",
+    "s.at": "Vier Hände", "s.am": "60 Minuten · Esther und Sara gemeinsam",
+    "s.ad": "Zwei Masseurinnen an einem Rücken, beide Seiten gleichzeitig. Unsere gründlichste Massage nach einer Woche Golf.",
+    "s.ap": "<span data-price=\"four\"></span><span class=\"cur\">€</span>",
+    "s.badge": "Unsere Empfehlung",
+    "s.bt": "Die Golfer-90", "s.bm": "90 Minuten · eine Masseurin",
+    "s.bd": "Zeit für Rücken, Hüfte, Schultern, Unterarme und Beine. Die Massage, die wir den meisten Golfern empfehlen.",
+    "s.bp": "<span data-price=\"ninety\"></span><span class=\"cur\">€</span>",
+    "s.ct": "Die 60", "s.cm": "60 Minuten · eine Masseurin",
+    "s.cd": "Zwei oder drei Zonen, gründlich bearbeitet. Ideal zwischen zwei Runden.",
+    "s.cp": "<span data-price=\"sixty\"></span><span class=\"cur\">€</span>",
+    "s.pick": "Diese wählen",
+    "s.duo": "<b>Zu zweit hier?</b> Jeder bekommt eine eigene Therapeutin, gleichzeitig: 60 Minuten<span class=\"pr\">, <span data-price=\"duo\"></span> € für beide</span>.",
+    "s.np": "<b>Die Termine.</b> Wir schicken Ihnen die freien Termine per WhatsApp. Dann entscheiden Sie.",
+    "s.inc": "<b>Anfahrt zu Ihrer Villa: +20\u00a0€ pro Besuch</b>, zusätzlich zum Preis der Massage. Wir bringen Massageliege, Handtücher, Aromaöle und Musik mit. Nur Barzahlung, wenn wir fertig sind.",
+    "s.few": "<b>Wir sind zu zweit.</b> Zu jedem Termin kommen noch Anfahrt und Aufbau dazu. So bleiben nur wenige Termine pro Tag. Am besten buchen Sie früh.",
+    "b.eyebrow": "Buchung",
+    "b.title": "Ihre Massage buchen",
+    "b.lead": "Dreimal tippen, dann öffnet sich WhatsApp mit Ihrer fertigen Nachricht. Vor dem Senden können Sie alles ändern.",
+    "b.l1": "Massage", "b.l2": "Tag", "b.l3": "Wie viele Personen?",
+    "b.s1": "Vier Hände · 60 Min.", "b.s2": "Die Golfer-90", "b.s3": "Die 60", "b.s4": "Zu zweit · 60 Min.",
+    "b.d1": "Heute", "b.d2": "Morgen", "b.d3": "Anderer Tag",
+    "b.p3": "3 oder mehr",
+    "b.msg": "Ihre Nachricht",
+    "b.send": "Per WhatsApp senden",
+    "b.c1": "WhatsApp oder Anruf", "b.c2": "E-Mail", "b.c3": "Erreichbar", "b.c3v": "Täglich von 9 bis 22 Uhr",
+    "b.c4": "Wir sprechen", "b.c4v": "Deutsch, Englisch, Spanisch, Niederländisch, Portugiesisch, Italienisch",
+    "a.eyebrow": "Noch unentschlossen?",
+    "a.title": "Drei weitere Gäste, dann nüchterne Fakten",
+    "a.q1": "„Sarah hat während meines Urlaubs eine fantastische Massage in meinem Hotelzimmer durchgeführt, nichts war ihr zu viel Mühe, sie hat alles erklärt, sehr zu empfehlen!“",
+    "a.m1": "August 2026 · allein gereist · von Tripadvisor aus dem Englischen übersetzt",
+    "a.q2": "„Ich hatte eine schöne Massage und kann sie nur empfehlen. Es waren sehr entspannende zwei Stunden, welche schnell vergingen. Eine sympathische, komepetente Masseurin, englischsprachig. Gerne wieder!“",
+    "a.m2": "Juni 2026 · allein gereist",
+    "a.q3": "„[…] Sie haben unsere Erwartungen bei weitem übertroffen und dafür gesorgt, dass wir abschalten und die gesamte angesammelte Spannung loslassen konnten. Sie waren sehr freundlich und der Umgang war tadellos professionell.“",
+    "a.m3": "Juni 2026 · als Paar · von Tripadvisor aus dem Spanischen übersetzt",
+    "a.wt": "Wer hinter Re·Vive steht",
+    "a.wd": "Ein kleines Wellnessteam im Süden von Gran Canaria: Massage, Training und Gesundheitscoaching, direkt bei Ihnen. Von unseren 65 Bewertungen auf Tripadvisor geben 64 die volle Punktzahl, fünf von fünf. Eine einzige gibt vier.",
+    "a.ct": "Was Warten kostet",
+    "a.cd": "Diese Woche stehen noch ein paar Runden an, und die Belastung summiert sich von Runde zu Runde. Der erste Abschlag morgen kommt so oder so. In Ihrer Hand liegt, was Sie bis dahin für Ihren Rücken tun.",
+    "a.alt1": "Lieber erst telefonieren? Rufen Sie an:", "a.alt2": ", oder schreiben Sie an",
+    "a.share": "Sie spielen mit Freunden? Schicken Sie ihnen diese Seite.",
+    "a.shareb": "Seite teilen",
+    "q.title": "Was Golfer uns fragen",
+    "q.1q": "Was für eine Massage ist das?",
+    "q.1a": "Eine professionelle Sport- und Entspannungsmassage, abgestimmt auf die Belastungen, die Golf dem Körper zumutet. Sie sind die ganze Zeit mit Handtüchern bedeckt, und wir arbeiten an den Muskeln: Rücken, Hüfte, Schultern, Arme und Beine.",
+    "q.2q": "Vor oder nach der Runde?",
+    "q.2a": "Am sinnvollsten nach der Runde oder an einem Ruhetag. Wenn Sie die Massage vor dem Spiel möchten, sagen Sie es uns, dann arbeiten wir sanfter.",
+    "q.3q": "Wo bauen Sie auf, und was brauche ich?",
+    "q.3a": "Terrasse, Wohnzimmer oder Schlafzimmer. Wir brauchen eine freie Fläche von etwa 2 mal 3 Metern. Alles andere bringen wir mit.",
+    "q.4q": "Kann meine Begleitung auch eine Massage bekommen?",
+    "q.4a": "Ja. Esther und Sara arbeiten entweder gleichzeitig, Seite an Seite, oder nacheinander.",
+    "q.5q": "Ich habe eine Verletzung. Ist das ein Problem?",
+    "q.5a": "Sagen Sie es uns bei der Buchung. Eine Wellnessmassage ersetzt weder Arzt noch Physiotherapeut. Bei einer frischen Verletzung, stechendem Schmerz, Taubheitsgefühl oder Kribbeln gehen Sie bitte zuerst zum Arzt.",
+    "q.6q": "Wie bezahle ich?",
+    "q.6a": "Nur bar, am Ende der Massage.",
+    "q.7q": "Gehört das zum Resort?",
+    "q.7a": "Nein. Re·Vive ist ein unabhängiges Wellnessteam. Wir kommen in private Villen, Hotels und Wohnungen im ganzen Süden von Gran Canaria.",
+    "z.tag": "We bring wellness to your place.",
+    "z.ind": "Re·Vive Gran Canaria ist ein unabhängiger Wellness-Service. Wir gehören weder zum Golfresort noch zum Golfclub oder zu einem Hotel und werden von ihnen auch nicht empfohlen oder unterstützt.",
+    "z.med": "Dies ist eine Wellnessmassage. Sie ist keine medizinische Behandlung und ersetzt weder Arzt noch Physiotherapeut.",
+    "z.priv": "Diese Seite verwendet keine Cookies und speichert nichts auf Ihrem Telefon.",
+    "z.srct": "Quellen",
+    "x.q": "„Diese Massage ist jeden Cent wert!“",
+    "x.toast": "Jens M · Tripadvisor · Juli 2026",
+    "y.title": "Danke.",
+    "y.lead": "WhatsApp hat sich mit Ihrer Nachricht geöffnet. Sobald Sie sie abschicken, geht es so weiter:",
+    "y.1": "Wir antworten mit zwei Terminen. Jeden Tag, 9:00 bis 22:00 Uhr.",
+    "y.2": "Sie wählen einen aus und nennen uns Ihre Unterkunft.",
+    "y.3": "Wir kommen mit allem, was nötig ist. Sie brauchen nur eine freie Fläche von etwa 2 mal 3 Metern.",
+    "y.next": "Sie spielen diese Woche mit Freunden? Schicken Sie ihnen diese Seite.",
+    "y.close": "Zurück zur Seite",
+    "y.again": "WhatsApp hat sich nicht geöffnet? Hier tippen."
   };
 
   var $ = function (s, c) { return (c || doc).querySelector(s); };
@@ -1087,7 +1320,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
 
   function applyLang() {
     root.lang = lang;
-    var dict = lang === "es" ? ES : EN;
+    var dict = lang === "es" ? ES : lang === "de" ? DE : EN;
     $$("[data-t]").forEach(function (el) {
       var k = el.getAttribute("data-t");
       if (k === "h.title") return;
@@ -1095,6 +1328,10 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     });
     $("#h1").textContent = inVilla ? L().hTitleVilla : L().hTitleOther;
     if (!inVilla) { var p2 = $('[data-t="p.2t"]'); if (p2) p2.textContent = L().p2Other; }
+    var otherParams = new URLSearchParams();
+    if (qs.has("da")) otherParams.set("da", qs.get("da"));
+    otherParams.set("lang", lang);
+    $("#villa-massages").setAttribute("href", "../masajes-salobre/?" + otherParams.toString());
     doc.title = L().title;
     var md = $('meta[name="description"]'); if (md) md.setAttribute("content", L().desc);
     if (SHOW_PRICES) $$("[data-price]").forEach(function (el) { var p = PRICES[el.getAttribute("data-price")]; if (p != null) el.textContent = p; });
@@ -1106,6 +1343,8 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     $("#perks").setAttribute("aria-label", L().perks);
     $$(".rev .stars").forEach(function (st) { st.setAttribute("aria-label", L().stars); });
     $$("img[data-alt]").forEach(function (im) { var a = L().alts[im.getAttribute("data-alt")]; if (a) im.alt = a; });
+    /* Le recensioni si leggono su Tripadvisor nella stessa lingua in cui sono riportate qui */
+    var more = $('a[data-t="r.more"]'); if (more) more.href = L().ta;
     var d = new Date();
     try { $("#sc-date").textContent = "Salobre · " + d.toLocaleDateString(L().date, { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
     buildRows();
@@ -1126,6 +1365,9 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     });
   }
 
+  /* Il nome della zona dentro una frase: minuscolo in inglese e spagnolo; in tedesco i nomi restano maiuscoli */
+  function inList(z) { return lang === "de" ? (z.deL || z.de) : z[lang].toLowerCase(); }
+
   function total() { return ZONES.reduce(function (s, z) { return s + score[z.id]; }, 0); }
   function marked() {
     return ZONES.filter(function (z) { return score[z.id] > 0; })
@@ -1143,7 +1385,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     });
     $("#total").textContent = t === 0 ? s.par : "+" + t;
     var r = !touched ? s.start : t === 0 ? s.read0 : t <= 2 ? s.read1 : t <= 5 ? s.read2 : (FOUR_HANDS ? s.read3 : s.read3b);
-    var areas = m.slice(0, 3).map(function (z) { return z[lang].toLowerCase(); }).join(", ");
+    var areas = m.slice(0, 3).map(inList).join(", ");
     var rec = recommend(t);
     var html = "<h3>" + r[0].replace("{n}", t) + "</h3><p>" + r[1].replace("{areas}", areas) + "</p>";
     if (touched) html += '<span class="sc-rec">' + s.rec + ": " + s.sesShort[rec] + (SHOW_PRICES ? " · " + s.money(PRICES[rec]) : "") + "</span>";
@@ -1159,10 +1401,20 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
     if (sel.day) lines.push(s.mDay + ": " + s.days[sel.day]);
     if (sel.ppl) lines.push(s.mPpl + ": " + s.ppl[sel.ppl]);
     var m = marked();
-    if (m.length) lines.push(s.mCard + ": " + m.map(function (z) { return z[lang].toLowerCase() + " (" + s.sev[score[z.id]] + ")"; }).join(", "));
+    if (m.length) lines.push(s.mCard + ": " + m.map(function (z) { return inList(z) + " (" + s.sev[score[z.id]] + ")"; }).join(", "));
     lines.push(SHOW_PRICES ? s.mAsk : s.mAskNP);
     if (ref) lines.push("[ref " + ref + "]");
     var txt = lines.join("\n");
+    if (lang === "de") {
+      var es = STR.es, translated = [es.mHello];
+      if (sel.ses) translated.push(es.mSes + ": " + es.ses[sel.ses]);
+      if (sel.day) translated.push(es.mDay + ": " + es.days[sel.day]);
+      if (sel.ppl) translated.push(es.mPpl + ": " + es.ppl[sel.ppl]);
+      if (m.length) translated.push(es.mCard + ": " + m.map(function (z) { return z.es.toLowerCase() + " (" + es.sev[score[z.id]] + ")"; }).join(", "));
+      translated.push(SHOW_PRICES ? es.mAsk : es.mAskNP);
+      if (ref) translated.push("[ref " + ref + "]");
+      txt += "\n\nTraducción: " + translated.join("\n");
+    }
     $("#msg").textContent = txt;
     var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(txt);
     $$("a[data-wa]").forEach(function (a) { a.href = url; });
@@ -1223,7 +1475,7 @@ html:not(.has-prices) .plan .btn{margin-top:auto}
 
   /* Condividere con i compagni di gioco */
   function share(btn) {
-    var u = location.origin + location.pathname + "?da=" + (ref ? ref + "-s" : "s") + (lang === "es" ? "&lang=es" : "");
+    var u = location.origin + location.pathname + "?da=" + (ref ? ref + "-s" : "s") + (lang !== "en" ? "&lang=" + lang : "");
     if (navigator.share) { navigator.share({ title: doc.title, text: inVilla ? L().shareText : L().shareTextOther, url: u }).catch(function () {}); return; }
     var done = function () { var old = btn.innerHTML; btn.textContent = L().shared; setTimeout(function () { btn.innerHTML = old; }, 2200); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, function () {}); else done();
